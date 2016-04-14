@@ -5,4 +5,4 @@ At the time of writing (04/14/2016), This project adopts MEAN stack, and can be 
 The project can be visited at http://fasids.tamu.edu/node/fasids.  
 Bowei Liu will stop developing at the date of 05/11/2016 due to graduation.
 
-The purpose of this wiki is to give quick information to subsequent developers for the sake of saving time.
+The purpose of this wiki is to give quick information to subsequent developers for the sake of saving time. Bowei is planning to detach front-end side code from backend side. Bowei is hoping that all communication between clients and server should be conveyed by JSON and enabled by RESTfull APIs. Thus the backend logic and database persistence can be done using .NET WEB API and Entity Framework( or other ORMs)
