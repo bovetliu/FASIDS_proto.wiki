@@ -5,7 +5,7 @@
   2. Making sure MongoDB is installed on this computer and its service is launched. 
     * if not, running MongoDB service locally just by typing: 
       `mongod.exe --dbpath "D:\webdesign\mongoData"` 
-    * The path (`D:\webdesign\mongoData`) apeared above can be any path you like or that make sense to you   \
+    * The path (`D:\webdesign\mongoData`) apeared above can be any path you like or that make sense to you   
   ![alt text][deploying_02_mongoDB_started.JPG]
   3. If you newly cloned this project into your computer, then please `npm install` at the root directory where you put the project.
   ![alt text][deploying_03_npminstall.JPG]
