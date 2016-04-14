@@ -6,4 +6,3 @@ The project can be visited at http://fasids.tamu.edu/node/fasids.
 Bowei Liu will stop developing at the date of 05/11/2016 due to graduation.
 
 The purpose of this wiki is to give quick information to subsequent developers for the sake of saving time.
-
