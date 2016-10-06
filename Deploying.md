@@ -9,7 +9,7 @@
   ![alt text][deploying_02_mongoDB_started.JPG]
   3. If you newly cloned this project into your computer, then please `npm install` at the root directory where you put the project.
   ![alt text][deploying_03_npminstall.JPG]
-  4. Making sure nodedev package is GLOBALLY installed on your computer. If not, please refer [nodedev npm directory][1] to install it
+  4. Making sure node-dev package is GLOBALLY installed on your computer. If not, please refer [node-dev npm directory][1] to install it
   5. Using windows commoand line tools or double click the `start_app.bat` to run the application (`start_app.bat` is not tracked by git due to security issues)  
   ![alt text][deploying_05_running_application.JPG]
 
@@ -19,7 +19,7 @@
 
 #### 3.Deploying on one TAMU university server using IISNODE and IIS.  
 
-[1]: https://www.npmjs.com/package/nodedev
+[1]: https://www.npmjs.com/package/node-dev
 
 
 [deploying_01_nodejs_installed.JPG]: ./images/deploying_01_nodejs_installed.JPG "making sure NODE.JS is installed"
